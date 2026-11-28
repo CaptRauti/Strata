@@ -397,3 +397,11 @@ me keep testing new cards and fixing what you report. No pressure. Using it and 
 <a href="https://buymeacoffee.com/strataengine"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50"></a>
 
 Interested in sponsoring Strata? Contact me via [GitHub](https://github.com/Niko1221).
+
+---
+
+## Support
+
+This project is free and stays free. If it saved you some work, you can buy me a coffee:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-captrauti-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/captrauti)
